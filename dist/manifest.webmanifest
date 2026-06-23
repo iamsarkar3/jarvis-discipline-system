@@ -1,0 +1,12 @@
+{
+  "name": "JARVIS",
+  "short_name": "JARVIS",
+  "description": "A calm, personal routine and productivity coach.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fff9f0",
+  "theme_color": "#da6089",
+  "icons": [
+    { "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}

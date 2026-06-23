@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; min-width: 320px; font-family: Inter, sans-serif; background: #FFFCF8; }
+  button, input, select, textarea { font: inherit; }
+  button { -webkit-tap-highlight-color: transparent; }
+  ::selection { background: #F9D6E2; color: #2E2937; }
+  .dark ::selection { background: #6B5368; color: #fff; }
+}
+
+@layer components {
+  .button-primary { @apply inline-flex min-h-10 items-center gap-2 rounded-xl bg-rose-500 px-4 py-2.5 text-sm font-bold text-white shadow-sm shadow-rose-200 transition duration-200 hover:-translate-y-0.5 hover:bg-rose-400 hover:shadow-md active:translate-y-0 dark:shadow-none; }
+  .button-secondary { @apply inline-flex min-h-10 items-center gap-2 rounded-xl bg-[#F7F3F4] px-3.5 py-2 text-sm font-bold text-[#716875] transition hover:bg-rose-100 hover:text-rose-500 dark:bg-white/5 dark:text-[#D2CAD5] dark:hover:bg-white/10 dark:hover:text-rose-200; }
+  .icon-button { @apply grid h-10 w-10 place-items-center rounded-xl text-[#817784] transition hover:bg-rose-50 hover:text-rose-500 dark:text-[#B9B1BE] dark:hover:bg-white/10 dark:hover:text-rose-200; }
+  .field-label { @apply mb-1.5 block text-xs font-bold text-[#766D79] dark:text-[#C9C0CD]; }
+  .field-input { @apply h-11 w-full rounded-xl border border-[#E9E1E5] bg-white px-3 text-sm text-ink outline-none transition placeholder:text-[#B9B0BA] focus:border-rose-300 focus:ring-2 focus:ring-rose-100 dark:border-white/10 dark:bg-white/5 dark:text-white dark:focus:border-rose-400 dark:focus:ring-rose-500/15; }
+  .field-icon { @apply absolute left-3 top-3 text-[#A299A4]; }
+  .journal-input { @apply w-full resize-none rounded-xl border border-[#EEE7E8] bg-[#FFFCFC] p-3 text-sm leading-6 text-ink outline-none transition placeholder:text-[#B7AFB8] focus:border-lavender-400 focus:ring-2 focus:ring-lavender-100 dark:border-white/10 dark:bg-white/[.03] dark:text-white dark:focus:border-lavender-400 dark:focus:ring-lavender-500/15; }
+  .eyebrow { @apply mb-1.5 text-[11px] font-bold uppercase tracking-[.15em] text-rose-500; }
+  .page-title { @apply font-display text-3xl font-semibold tracking-tight text-ink dark:text-white sm:text-4xl; }
+  .page-copy { @apply mt-2 max-w-xl text-sm leading-6 text-[#827986] dark:text-[#BEB6C1] sm:text-base; }
+}
+
+@layer utilities {
+  .line-clamp-2 { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+}
+
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { border: 3px solid transparent; border-radius: 999px; background: #D7CFD4; background-clip: padding-box; }
+.dark ::-webkit-scrollbar-thumb { background: #655C69; background-clip: padding-box; }
